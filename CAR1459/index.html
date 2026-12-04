@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indigo Carbon Document Library</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=71818687">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img class="logo logo-light" src="logo-color.png" alt="Indigo Carbon"><img class="logo logo-dark" src="logo-white.png" alt="Indigo Carbon"><h1 id="site-title">Indigo Carbon Document Library</h1><span id="count" class="muted"></span></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search title, document ID or filename  ( / )" autocomplete="off">
+    <select id="sort" aria-label="Sort">
+      <option value="title">Sort: Title</option>
+      <option value="id">Sort: Document ID</option>
+      <option value="size">Sort: Size</option>
+    </select>
+    <button id="view" title="Toggle card / list view">List</button>
+    <button id="theme" title="Toggle theme (t)">Theme</button>
+  </div>
+</header>
+<main>
+  <aside class="filters">
+    <div class="fhead"><strong>Filters</strong><button id="clear" class="link">Clear all</button></div>
+    <section><h2>Reporting period</h2><select id="f-rp" class="fsel" aria-label="Reporting period"></select></section>
+    <section><h2>Document type</h2><select id="f-type" class="fsel" aria-label="Document type"></select></section>
+    <section><h2>Topic <button id="clear-topic" class="link mini" hidden>clear</button></h2><div id="f-topic" class="chips"></div></section>
+  </aside>
+  <section class="results">
+    <div id="status" class="muted"></div>
+    <div id="grid" class="grid" role="list"></div>
+  </section>
+</main>
+<footer class="muted">Keys: <kbd>/</kbd> search · <kbd>j</kbd>/<kbd>k</kbd> move · <kbd>o</kbd> open · <kbd>r</kbd> random · <kbd>t</kbd> theme · <span id="gen"></span></footer>
+<script src="app.js?v=21f29486"></script>
+</body>
+</html>

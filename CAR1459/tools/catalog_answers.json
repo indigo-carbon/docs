@@ -1,0 +1,2385 @@
+{
+ "21047.53 CAR1459 Indigo RP4 Ver Opinion V3 Final.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Verification Results"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "21047.53 CAR1459 Indigo SEP RP4 Ver Report V3.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Verification Results"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "Addressing_incomplete_field_data_v4_4_1.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Soil Sampling"
+  ]
+ },
+ "CAR1459-RP3_Quantification Diagram.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "CAR1459_DayCentCR_1.0.2_model_validation.pdf": {
+  "rp": [
+   "RP2",
+   "RP3"
+  ],
+  "types": [
+   "Model Validation Report"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "CAR1459_DaycentCR_v1.1.0_Model_Validation_Report-Combined-PUBLIC-1.pdf": {
+  "rp": [
+   "RP4",
+   "RP5"
+  ],
+  "types": [
+   "Model Validation Report"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "CAR1459_model_val_DayCentCR_1.0.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "CAR1459_Monitoring_Plan_v3.4.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Monitoring Plan"
+  ],
+  "topics": [
+   "Additionality",
+   "Soil Sampling",
+   "Quantification",
+   "Modeling",
+   "Data Collection",
+   "QA/QC",
+   "Leakage",
+   "Guidance",
+   "Non-GHG Impacts"
+  ]
+ },
+ "CAR1459_Monitoring_Plan_v5.4.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Monitoring Plan"
+  ],
+  "topics": [
+   "Additionality",
+   "Soil Sampling",
+   "Quantification",
+   "Modeling",
+   "Data Collection",
+   "QA/QC",
+   "Leakage",
+   "Guidance",
+   "Non-GHG Impacts"
+  ]
+ },
+ "CAR1459_Monitoring_Report_2024_v3.6(5Jan2024).pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Monitoring Report"
+  ],
+  "topics": [
+   "Quantification",
+   "Leakage"
+  ]
+ },
+ "CAR1459_Monitoring_Report_v5.8.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Monitoring Report"
+  ],
+  "topics": [
+   "Quantification",
+   "Leakage"
+  ]
+ },
+ "CAR1459_RP1_Monitoring-Plan.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Soil Sampling",
+   "Quantification",
+   "Modeling",
+   "Data Collection",
+   "QA/QC",
+   "Leakage",
+   "Guidance",
+   "Non-GHG Impacts"
+  ]
+ },
+ "CAR1459_RP1_Monitoring-Report.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Leakage"
+  ]
+ },
+ "CAR1459_RP1_Verification Report.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "CAR1459_RP1_Verification-Statement.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "CAR1459_RP2_Monitoring-Plan_v2.1.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Soil Sampling",
+   "Quantification",
+   "Modeling",
+   "Data Collection",
+   "QA/QC",
+   "Leakage",
+   "Guidance",
+   "Non-GHG Impacts"
+  ]
+ },
+ "CAR1459_RP2_Monitoring-Report_v2.2.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Leakage"
+  ]
+ },
+ "CAR1459_RP2_Verification-Report.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "CAR1459_RP2_Verification-Statement.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "CAR1459_RP3_Verification-Report.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "CAR1459_RP3_Verification-Statement.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Verification"
+  ]
+ },
+ "CAR1459_RP4_Monitoring_Plan_v4.5.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Monitoring Plan"
+  ],
+  "topics": [
+   "Additionality",
+   "Soil Sampling",
+   "Quantification",
+   "Modeling",
+   "Data Collection",
+   "QA/QC",
+   "Leakage",
+   "Guidance",
+   "Non-GHG Impacts"
+  ]
+ },
+ "CAR1459_RP4_Monitoring_Report_v4.5.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Monitoring Report"
+  ],
+  "topics": [
+   "Quantification",
+   "Leakage"
+  ]
+ },
+ "CAR1459_RP4_Quantification Diagram.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "Desai-review-of-DayCent_CR_1.1.0_Review-of-2024-cal-val-3-18-2024-ARD.pdf": {
+  "rp": [
+   "RP4",
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Verification"
+  ]
+ },
+ "Dietze_review_CAR1459_model_val_DayCentCR_1.0.2_v2.pdf": {
+  "rp": [
+   "RP2",
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Verification"
+  ]
+ },
+ "Dietze_review_CAR1459_model_val_DayCentCR_1.0.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Verification"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0001_FINAL - Soil Carbon (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0002_FINAL - Bulk Density (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0003_FINAL - pH and Texture Composite (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0004_FINAL - Field Mapping and Navigation.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0005_FINAL - Field equipment sanitation procedures.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0006_FINAL - Sample Shipment.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0007_FINAL - Soil Sampling Team Qualifications.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0010_FINAL (Round 4) – De minimis assessments.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0012_FINAL (Round 1) - Attestation of voluntary implementation form.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms",
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0013_FINAL (Round 1) - Attestation of regulatory compliance form.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0015_FINAL (Round 2) - Lab soil analysis procedures.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0018_FINAL - Additional management practice assessment.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0026a_FINAL - Constructing the common practice assessment Negative List for Additionality.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0026b_FINAL - County-level tillage rotation assessment report.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0026b_FINAL - County-level tillage rotation assessment.xlsx": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0026c_FINAL - Negative List.xlsx": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0026d_FINAL - CAR approval of county-level tillage rotation assessment.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0027_FINAL (Round 1) - Attestation of Title form.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0028_FINAL (Round 1) – Project Submittal form.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0030_FINAL (Round 1) - Model input mapping.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0031_FINAL - Gapfilling Procedures.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0048_FINAL - Logic used to construct baseline threads.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Quantification",
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0049_FINAL (Round 2) - Model Provider Documentation.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0054_FINAL - Imputation of bulk density, soil pH, and texture measurements.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0059_FINAL - CAR SDG Reporting Tool.xlsx": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Non-GHG Impacts",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0060_FINAL - Process to screen soil sampling datasets.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0062_FINAL - Addressing incomplete soil sample data.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0065_FINAL – Model output post-processing.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0066_FINAL – Project Data Flow Diagram.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0067_FINAL - CAR Written Guidance.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Guidance"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0068_FINAL - Details on the pre-strata.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Soil Sampling",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0069_FINAL - Data sources for data review.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0071_FINAL - APH Method for Leakage Calculation.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Leakage",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0072_FINAL - Model Sensitivity.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2020_0074_FINAL – Default Equation input mapping.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0001_v1 (July 29th, 2022) - Soil Carbon (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0002_v1 (July 29th, 2022) - Bulk Density (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0003_v1 (July 29th, 2022) - pH and Texture Composite (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0004_v1 (July 29th, 2022) - Field Mapping and Navigation.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0005_v1 (July 29th, 2022) - Field equipment sanitation procedures.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0006_v1 (July 29th, 2022) - Sample Shipment.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0007_v1 (July 29th, 2022) - Soil Sampling Team Qualifications.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0010_v2 - De minimis assessments (November 18th, 2022).pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0010_v2 - De minimis assessments.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0012_v1 (July 29, 2022) - Attestation of voluntary implementation.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms",
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0013_v1 (July 29, 2022) - Attestation Regulatory Compliance.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0015_v1 (July 29th, 2022) - Lab soil analysis procedures.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0018_v1 (July 29th, 2022) - Additional management practice assessment.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0026b_v1 (July 29th, 2022) - County-level tillage rotation assessment report.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0026c_v1 (July 29th, 2022) - Negative List.xlsx": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0027_v1 (July 29, 2022) - Attestation of Title form.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0028_v1 (July 29th, 2022) - Project Submittal form.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0030_v1 (July 29th, 2022) - Model input mapping.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0031_v1 (July 29th, 2022) - Gapfilling Procedures.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0048_v1 (July 29th, 2022) - Logic used to construct baseline threads.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Quantification",
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0049_v1 (July 29th, 2022) Model Provider Documentation (1).pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0054_v1 (July 29th, 2022) - Imputation of bulk density, soil pH, and texture measurements.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0059_v1 (July 29th, 2022) - CAR SDG Reporting Tool.xlsx": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms",
+   "Non-GHG Impacts"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0060_v1 (July 29th, 2022) - Process to screen soil sampling datasets.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0062_v1 (July 29th, 2022) - Addressing incomplete soil sample data.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0063_v1 (July 29th, 2022) - Details on addressing incomplete data.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0065_v1 (July 29th, 2022) - Model output post-processing.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0066_v1 (July 29th, 2022) - Project Data Flow.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0067_v2 - CAR Written Guidance (November 18th, 2022).xlsx": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Guidance"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0068_v1 (July 29th, 2022) - Details on the pre-strata.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Soil Sampling",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0069_v1 (July 29th, 2022) - Data sources for data review.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0071_v1 (July 29th, 2022) - APH Method for Leakage Calculation.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Leakage",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0072_v1 (July 29th, 2022) - Model Sensitivity.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0073_v2 - Model preparation  (November 18th, 2022).pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0074_v2 - Default Equation input mapping (November 18th, 2022).pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0075_v2 - Model Output Screening QC and Gap-filling Assessment  (November 18th, 2022).pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2021_0075_v2 - Model Output Screening QC and Gap-filling Assessment.pdf": {
+  "rp": [
+   "RP2"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0001_v1 (July 20th, 2023) - Soil Carbon (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0002_v1 (July 20th, 2023) - Bulk Density (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0003_v1 (July 20th, 2023) - pH and Texture Composite (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0004_v1 (July 20th, 2023) - Field Mapping and Navigation.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0005_v2 - Field equipment sanitation procedures.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0006_v1 (July 20th, 2023) - Sample Shipment.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0007_v2- Soil Sampling Team Qualifications .pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0010_v2– De minimis assessments.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0012_v1 (July 20th, 2023) - Attestation of voluntary implementation.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms",
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0013_v1 (July 20th, 2023) - Attestation Regulatory Compliance.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0015_v2 - Lab soil analysis procedures (1).pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0018_v2- Additional management practice assessment.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0026a_v2 - Constructing the common practice assessment Negative List for Additionality .pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0026b_v1 (July 20th, 2023) - County-level tillage rotation assessment.xlsx": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0026c_v1 (July 20th, 2023) - Negative List.xlsx": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0027_v1 (July 20th, 2023) - Attestation of Title Form.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0028_v1 (July 20th, 2023) - Project Submittal form.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0030_v2 - Model input mapping .pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0031_v2 - Gapfilling Procedures .pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0048_v1 (July 20th, 2023) - Logic used to construct baseline threads.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Quantification",
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0049_v1 (July 20th, 2023) Model Provider Documentation.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0054_v1 (July 20th, 2023) - Imputation of bulk density, soil pH, and texture measurements.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0059_v1 (July 20th, 2023) - CAR SDG Reporting Tool.xlsx": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms",
+   "Non-GHG Impacts"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0060_v1 (July 20th, 2023) - Process to screen soil sampling datasets.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0062_v1 (July 29th, 2022) - Addressing incomplete soil sample data.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0063_v1 (July 20th, 2023) - Details on addressing incomplete soil sampling data.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0065_v1 (July 20th, 2023) – Model output post-processing.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0066_v1 (July 20th, 2023) - Project Data Flow Diagram.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0067a_v1 - CAR Clarifications.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Guidance"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0068_v1 (July 20th, 2023) - Details on the pre-strata.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Soil Sampling",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0069_v1 (July 20th, 2023) - Data sources for data review.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0071_v1 (July 20th, 2023) - APH Method for Leakage Calculation.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Leakage",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0072_v1 (July 20th, 2023)- Model Sensitivity.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0073_v1 (July 20th, 2023) - Model preparation.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0074_v2 – Default Equation input mapping.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0075_v2 - Model Output Screening QC and Gap-filling Assessment.pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2022_0076_v2 Alternative fossil fuel accounting proposal (1).pdf": {
+  "rp": [
+   "RP3"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Guidance"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0001_v4.1_FINAL - Soil Carbon (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0002_v4.0_FINAL - Bulk Density (30.48 cm) Sampling.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0003_v4.0_FINAL - pH and Texture Composite (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0005_v4.0_FINAL- Field Equipment Sanitation Procedure.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0007_DRAFT - Soil-Sampling Team Qualifications.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0010_v4.0_FINAL - De-minimis Assessments.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0012_v4.1_FINAL - Attestation of Voluntary Implementation.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0013_v4.1_FINAL - Attestation of Regulatory Compliance.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0015_v4.0_FINAL - Soil Lab Analysis Procedure.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0018_v4.0_FINAL - Additional Management Practice Assessment.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0026a_v4.0_FINAL - Common Practice Assessment for Additionality.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0026b_v4.0_FINAL - County-level tillage rotation assessment.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0026c_v4.0_FINAL - Negative List.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0027_v4.1_FINAL - Attestation of Title.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0028_v4.0_FINAL – Project Submittal form.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0030_v4.0_FINAL - Model Input Mapping.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0031_v4.0_FINAL - Gap-filling Procedures.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0048_v4.0_FINAL - Logic used to contruct baseline threads.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0049_v4.0_FINAL - Model Provider Documentation.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0054_v4.1_FINAL-  Imputation of bulk density, soil pH, and texture measurements.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0059_v4.0_FINAL - CAR SDG Reporting Tool.xlsx": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms",
+   "Non-GHG Impacts"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0060_v4.0_FINAL - Process to screen soil sample datasets .pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0063_v4.0_FINAL - Details on addressing incomplete soil sample data.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0065_v4.0_FINAL - Model Output Post-Processing.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0066_v4.0_FINAL - Project Data Flow Diagram.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0067v4.1_Reserve Clarifications.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Guidance"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0068_v4.0_FINAL - Details on the pre-strata.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0069_v4.0_FINAL - Data sources for data review.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0071_v4.0_FINAL - Methods for Leakage Calculation.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Leakage"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0072_v4.0_FINAL - Model Sensitivity.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0073_v4.0_FINAL - Model Preparation.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0074_v4.0_FINAL - Default Equation Mapping.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2023_0076_v4.0_FINAL - Proposal for an alternative approach for estimating CO2 from fossil fuel use.pdf": {
+  "rp": [
+   "RP4"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Guidance"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0001 - Soil Carbon 30cm Sampling.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0002 - Bulk Density (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0003 - pH and Texture Composite (30 cm) Sampling.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0005 - Field equipment sanitation procedures.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0007_DRAFT - Soil-Sampling Team Qualifications.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0010 - De minimis assessments.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0015 - Lab soil analysis procedures.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0018 - Additional management practice assessment.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0026a - Constructing the common practice assessment Negative List for Additionality.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0026b - County-level tillage rotation assessment.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0026c_v- Negative List.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0028 – Project Submittal form.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Registry Forms"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0030 - Model input mapping.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0031 - Gapfilling Procedures.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0048 - Logic used to construct baseline threads.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Additionality",
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0049 - Model Provider Documentation.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0054 -  Imputation of bulk density, soil pH, and texture measurements.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0059 - SDG Reporting Tool.xlsx": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Registry Forms",
+   "Non-GHG Impacts"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0060 - Process to screen soil sampling datasets.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0063 - Details on addressing incomplete soil sample data.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0065 - Model Output Post-Processing.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0066 - Project Data Flow Diagram.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0067b - Grazing Estimation Variance proposal.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Guidance",
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0067c - Grazing estimation variance determination.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Guidance"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0068 - Details on the pre-strata.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Soil Sampling",
+   "Quantification",
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0069 - Data sources for data review.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Data Collection",
+   "QA/QC"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0071 - Methods for Leakage Calculation.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Leakage"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0072 - Model Sensitivity.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0073 - Model preparation.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0074 - Default Equation Mapping.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification"
+  ]
+ },
+ "IndigoCarbon_US-1_2024_0076 - Alternative fossil fuel accounting proposal.pdf": {
+  "rp": [
+   "RP5"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Quantification",
+   "Guidance"
+  ]
+ },
+ "McConkey_review_of_CAR1459_model_val_DayCentCR_1.0_20210921.pdf": {
+  "rp": [
+   "RP1"
+  ],
+  "types": [
+   "Supporting Document"
+  ],
+  "topics": [
+   "Modeling",
+   "Verification"
+  ]
+ }
+}
