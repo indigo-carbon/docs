@@ -150,3 +150,6 @@
     else if (k === "t") $("theme").click();
   });
 })();
+
+// keep the sticky filters pane below the sticky header, even when the header wraps onto two lines
+(()=>{const t=document.querySelector("header.top");if(!t)return;const set=()=>document.documentElement.style.setProperty("--top-h",t.offsetHeight+"px");set();new ResizeObserver(set).observe(t);})();
